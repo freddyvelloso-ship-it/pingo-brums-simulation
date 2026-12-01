@@ -1,0 +1,17 @@
+{
+  "status": "new independent reconstruction, not original simulation",
+  "n_per_cell": 20000,
+  "rho_index": 2,
+  "protocol": "v56_floor",
+  "sessions": 80,
+  "seed": "SeedSequence([20261128, rho_index])",
+  "generator": "PCG64",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "python": "3.13.5",
+  "scale_sd": 2.5,
+  "rounding": "floor(x+0.5), then clip [0,16]",
+  "drift": "min((session-1)/60,1) * D",
+  "near_cancellation": "var <=1e-28 after explicit recentering -> unavailable; exact case 51 in verify.py",
+  "scope": "BRUMS pathway only; UFG no-floor variant exploratory, not full protocol; no Coach simulation or app validation"
+}
