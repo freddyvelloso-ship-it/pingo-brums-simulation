@@ -1,0 +1,26 @@
+{
+  "component_order": ["BRUMS", "RESTQ-Sport-36", "ACSI-28BR", "GSE-10", "PMCSQ-2BR", "CBSS"],
+  "sessions": {
+    "S1": {
+      "eligible_source_ids": ["B1", "R1", "A1", "G1", "M1", "C1"],
+      "status": ["session_specific", "current_next_window_open", "current", "current", "current", "current"],
+      "weekly_balance": 0
+    },
+    "S2": {
+      "eligible_source_ids": ["B2", "R1", "A1", "G1", "M1", "C1"],
+      "status": ["session_specific", "current_next_window_open", "current", "current", "current", "current"],
+      "weekly_balance": 0
+    },
+    "S3": {
+      "eligible_source_ids": ["B3", null, "A1", "G1", "M1", "C1"],
+      "status": ["session_specific", "expired", "current", "current", "current", "current"],
+      "weekly_balance": null
+    }
+  },
+  "days": {
+    "2026-12-07": {"scheduled_sessions": 2, "sessions_without_eligible_brums": 0},
+    "2026-12-08": {"scheduled_sessions": 0, "sessions_without_eligible_brums": 0},
+    "2026-12-09": {"scheduled_sessions": 1, "sessions_without_eligible_brums": 0}
+  },
+  "distinct_eligible_sources_used": [3, 1, 1, 1, 1, 1]
+}

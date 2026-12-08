@@ -1,0 +1,22 @@
+{
+  "athlete": "synthetic-01",
+  "fixtures": "Entirely synthetic. Local timestamps include their UTC offset. Each of the five measures collected less often than BRUMS has one eligible response; scheduled windows are fixture inputs.",
+  "timezone": "America/Sao_Paulo",
+  "period_start": "2026-12-07",
+  "period_end": "2026-12-09",
+  "sessions": [
+    {"id": "S1", "start": "2026-12-07T08:00:00-03:00"},
+    {"id": "S2", "start": "2026-12-07T16:00:00-03:00"},
+    {"id": "S3", "start": "2026-12-09T08:30:00-03:00"}
+  ],
+  "responses": [
+    {"id": "B1", "instrument": "BRUMS", "session": "S1", "collected": "2026-12-07T07:36:00-03:00", "eligible": true},
+    {"id": "B2", "instrument": "BRUMS", "session": "S2", "collected": "2026-12-07T15:30:00-03:00", "eligible": true},
+    {"id": "B3", "instrument": "BRUMS", "session": "S3", "collected": "2026-12-09T08:17:00-03:00", "eligible": true},
+    {"id": "R1", "instrument": "RESTQ-Sport-36", "collected": "2026-11-29T10:00:00-03:00", "eligible": true, "weekly_balance": 0, "next_opens": "2026-12-06T08:00:00-03:00", "next_closes": "2026-12-07T23:59:00-03:00"},
+    {"id": "A1", "instrument": "ACSI-28BR", "collected": "2026-11-15T09:00:00-03:00", "eligible": true, "next_opens": "2027-02-14T09:00:00-03:00", "next_closes": "2027-02-28T09:00:00-03:00"},
+    {"id": "G1", "instrument": "GSE-10", "collected": "2026-11-15T09:00:00-03:00", "eligible": true, "next_opens": "2027-02-14T09:00:00-03:00", "next_closes": "2027-02-28T09:00:00-03:00"},
+    {"id": "M1", "instrument": "PMCSQ-2BR", "collected": "2026-11-15T09:00:00-03:00", "eligible": true, "next_opens": "2027-02-14T09:00:00-03:00", "next_closes": "2027-02-28T09:00:00-03:00"},
+    {"id": "C1", "instrument": "CBSS", "collected": "2026-11-15T09:00:00-03:00", "eligible": true, "next_opens": "2027-05-16T09:00:00-03:00", "next_closes": "2027-05-30T09:00:00-03:00"}
+  ]
+}
